@@ -1,0 +1,11 @@
+{
+  "name": "all_map",
+  "version": "0.1.0",
+  "description": "Global historical map platform for life journeys, stories and local history",
+  "private": true,
+  "scripts": {
+    "start": "echo 'Open src/starter/index.html or serve the directory'"
+  },
+  "keywords": ["map", "geojson", "historical", "maplibre"],
+  "license": "MIT"
+}
